@@ -1,0 +1,59 @@
+{
+  "scenarios": [
+    {
+      "name": "Weekly product sync",
+      "participants": 6,
+      "duration_min": 45,
+      "hourly_rate": 60,
+      "frequency_month": 4.33,
+      "prep_min": 10,
+      "room_cost": 0,
+      "value_score": 8,
+      "async_replace_pct": 25
+    },
+    {
+      "name": "All-hands status",
+      "participants": 28,
+      "duration_min": 60,
+      "hourly_rate": 55,
+      "frequency_month": 4.33,
+      "prep_min": 5,
+      "room_cost": 20,
+      "value_score": 4,
+      "async_replace_pct": 80
+    },
+    {
+      "name": "Design critique",
+      "participants": 14,
+      "duration_min": 90,
+      "hourly_rate": 70,
+      "frequency_month": 2,
+      "prep_min": 20,
+      "room_cost": 0,
+      "value_score": 7,
+      "async_replace_pct": 30
+    },
+    {
+      "name": "Daily standup",
+      "participants": 8,
+      "duration_min": 15,
+      "hourly_rate": 60,
+      "frequency_month": 21,
+      "prep_min": 0,
+      "room_cost": 0,
+      "value_score": 6,
+      "async_replace_pct": 50
+    },
+    {
+      "name": "Legacy steering committee",
+      "participants": 12,
+      "duration_min": 120,
+      "hourly_rate": 90,
+      "frequency_month": 1,
+      "prep_min": 30,
+      "room_cost": 50,
+      "value_score": 2,
+      "async_replace_pct": 70
+    }
+  ]
+}
